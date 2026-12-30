@@ -21,3 +21,23 @@ Do evaluation dimensions that inspect evidence support and intermediate executio
 
 - Task success rate.
 - Claim accuracy.
+- Evidence support rate.
+
+## Secondary outcomes
+
+- Unsupported-claim rate.
+- Contradiction rate.
+- Step-level failure categories.
+- Recovery success, defined before annotation.
+
+## Validity safeguards
+
+- Do not use model-generated labels as the sole ground truth.
+- Separate evaluator development data from final evaluation data.
+- Report missing labels and denominators.
+- Do not tune prompts on the held-out evaluation set.
+- Publish limitations and negative results.
+
+## Open decisions
+
+The task domain, sample size, annotation handbook, agent implementations, statistical analysis plan, and baseline model selection must be finalized before confirmatory experiments.
