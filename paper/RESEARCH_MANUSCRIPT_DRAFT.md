@@ -34,3 +34,27 @@ Claims should be annotated using a documented handbook. At least two independent
 ## 4. Metrics
 
 For a set of runs, task success rate is the number of successful runs divided by the total number of runs. Claim accuracy is the number of correct labelled claims divided by all claims with correctness labels. Evidence support rate is the number of fully supported labelled claims divided by all claims with support labels. Partially supported, unsupported, and contradicted labels should also be reported separately in the final study.
+
+## 5. Experimental plan
+
+The planned study compares direct LLM execution, retrieval-augmented generation, and tool-using agent workflows on a common task set. It will examine baseline performance, evidence grounding, and intermediate error propagation. Model versions, prompts, decoding parameters, dataset versions, sample sizes, and uncertainty estimates must be reported.
+
+## 6. Limitations
+
+The framework's validity depends on task representativeness, evidence quality, annotation consistency, and model coverage. Automated evaluators may introduce bias. Results on a bounded benchmark cannot establish universal agent reliability.
+
+## 7. Conclusion
+
+A robust evaluation of long-horizon agents should inspect not only whether a task was completed, but also whether claims were correct, evidence-backed, and produced through reliable execution. The proposed framework is a starting point for controlled empirical validation.
+
+## References for literature review
+
+The following references are starting points and must be checked against the original publications before submission:
+
+- Lewis et al. (2020), “Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.”
+- Yao et al. (2023), “ReAct: Synergizing Reasoning and Acting in Language Models.”
+- Schick et al. (2023), “Toolformer: Language Models Can Teach Themselves to Use Tools.”
+- Liu et al. (2024), “AgentBench: Evaluating LLMs as Agents.”
+- Mialon et al. (2023), “GAIA: A Benchmark for General AI Assistants.”
+
+**Publication note:** This is not yet a validated research paper. Complete the literature review, dataset construction, experiments, annotation, and results before submitting it as empirical research.
