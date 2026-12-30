@@ -1,0 +1,29 @@
+name: CI
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          if [ -d "src/agent_reliability_bench" ]; then
+            python -m pip install -e ".[dev]"
+          else
+            python -m pip install pytest ruff mypy
+          fi
+      - name: Run tests
+        run: |
+          if [ -d "tests" ]; then
+            pytest
+          else
+            echo "No tests directory yet; skipping pytest."
+          fi
+      - name: Run ruff
+        run: ruff check .
